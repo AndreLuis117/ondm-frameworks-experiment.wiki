@@ -1,0 +1,1 @@
+Para criar os ambientes de bancos de dados necessários para realização dos testes foi utilizada a ferramenta [Docker](https://www.docker.com/) que tem como objetivo virtualizar aplicações no conceito de “containers”.
