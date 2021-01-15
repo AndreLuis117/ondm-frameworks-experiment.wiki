@@ -14,7 +14,7 @@ Considerando que para rodar os ambientes foram necessários alguns detalhes espe
 Obs: Foi utilizado o PowerShell do Windows para executar os scripts.
 
 # Neo4j
-`docker run `
+docker run `
     --name neo4j_3.5.5_container `
     -p7474:7474 -p7687:7687 `
     -d `
@@ -26,4 +26,4 @@ Obs: Foi utilizado o PowerShell do Windows para executar os scripts.
 	--env NEO4J_dbms_connector_https_advertised__address="localhost:7473" `
 	--env NEO4J_dbms_connector_http_advertised__address="localhost:7474" `
 	--env NEO4J_dbms_connector_bolt_advertised__address="localhost:7687" `
-    neo4j:3.5.5`
+    neo4j:3.5.5
