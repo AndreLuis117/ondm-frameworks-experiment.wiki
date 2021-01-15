@@ -6,3 +6,24 @@ Considerando os bancos de dados selecionados para o experimento, foram utilizado
 * [Redis](https://hub.docker.com/_/redis)
 * [Cassandra](https://hub.docker.com/_/cassandra)
 * [Neo4j](https://hub.docker.com/_/neo4j)
+
+Falando mais especificamente do Docker, foi utilizada a versão de Windows para criação dos ambientes.
+
+Considerando que para rodar os ambientes foram necessários alguns detalhes específicos em alguns casos, abaixo serão declarados os scripts do docker utilizados para criação dos ambientes:
+
+Obs: Foi utilizado o PowerShell do Windows para executar os scripts.
+
+# Neo4j
+`docker run `
+    --name neo4j_3.5.5_container `
+    -p7474:7474 -p7687:7687 `
+    -d `
+    -v $HOME/neo4j/data:/data `
+    -v $HOME/neo4j/logs:/logs `
+    -v $HOME/neo4j/import:/var/lib/neo4j/import `
+    -v $HOME/neo4j/plugins:/plugins `
+    --env NEO4J_AUTH=neo4j/test `
+	--env NEO4J_dbms_connector_https_advertised__address="localhost:7473" `
+	--env NEO4J_dbms_connector_http_advertised__address="localhost:7474" `
+	--env NEO4J_dbms_connector_bolt_advertised__address="localhost:7687" `
+    neo4j:3.5.5`
