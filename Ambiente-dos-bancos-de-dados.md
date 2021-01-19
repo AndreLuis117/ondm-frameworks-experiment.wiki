@@ -12,7 +12,10 @@ Falando mais especificamente do Docker, foi utilizada a versão de Windows para 
 Considerando que para rodar os ambientes foram necessários alguns detalhes específicos em alguns casos, abaixo serão declarados os scripts do docker utilizados para criação dos ambientes:
 
 Obs: Foi utilizado o PowerShell do Windows para executar os scripts.
-
+# MongoDB
+```
+docker run -p 27017:27017 --name mongoDB_container --network-alias mongoDB_container -d mongo:4.4.1
+```
 # Neo4j
 ```
 docker run `
