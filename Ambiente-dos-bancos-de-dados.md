@@ -16,6 +16,12 @@ Obs: Foi utilizado o PowerShell do Windows para executar os scripts.
 ```
 docker run -p 27017:27017 --name mongoDB_container --network-alias mongoDB_container -d mongo:4.4.1
 ```
+
+# Redis
+```
+docker run -p 6379:6379 --name redis_container -d redis:6.0.8
+```
+
 # Neo4j
 ```
 docker run `
