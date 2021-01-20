@@ -22,6 +22,14 @@ docker run -p 27017:27017 --name mongoDB_container --network-alias mongoDB_conta
 docker run -p 6379:6379 --name redis_container -d redis:6.0.8
 ```
 
+# Cassandra
+
+Esse container será utilizada para os experimentos com todos os frameworks com exceção do Kundera, que funciona apenas com uma configuração especifica do Cassandra.
+
+```
+docker run --name cassandra_container -p 9042:9042 -d cassandra:3.11.8
+```
+
 # Cassandra (Kundera)
 ```
 docker run --name cassandra_container_kundera -d -e CASSANDRA_START_RPC=true -p 9160:9160 -p 9042:9042 -p 7199:7199 -p 7001:7001 -p 7000:7000 cassandra:3.11.8
