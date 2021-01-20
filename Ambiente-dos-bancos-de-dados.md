@@ -31,6 +31,9 @@ docker run --name cassandra_container -p 9042:9042 -d cassandra:3.11.8
 ```
 
 # Cassandra (Kundera)
+
+O Kundera possuí limitações de comunicação com o Cassandra. Ele funciona apenas usando a API Thrift, e por conta disso há um container com uma configuração específica para ele.
+
 ```
 docker run --name cassandra_container_kundera -d -e CASSANDRA_START_RPC=true -p 9160:9160 -p 9042:9042 -p 7199:7199 -p 7001:7001 -p 7000:7000 cassandra:3.11.8
 ```
