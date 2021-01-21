@@ -1,4 +1,4 @@
-O material utilizada como referencial para ajudar na construção dos testes e compreender a implementação de cada framework foi a oficial disponibilizada por cada um. Segue abaixo:
+O material utilizada como referencial para ajudar na construção dos testes e compreender a implementação de cada framework foi a oficial disponibilizada por cada um e também materiais complementares de blogs e outras paginas da internet. Segue abaixo referências:
 
 # JNoSql
 
